@@ -3,7 +3,7 @@
 An extension that transforms the look of yt music into the Comfort UI 21 from Bread Player
 
 ![description](preview.png)
-## Installation (Chrome / Edge / Brave)
+## Installation (Chrome / Edge)
 1. Unzip the file.
 2. Go to `chrome://extensions` (or `edge://extensions` in Edge) and enable **Developer mode**.
 3. Click **Load unpacked** → select the folder containing `manifest.json`.
