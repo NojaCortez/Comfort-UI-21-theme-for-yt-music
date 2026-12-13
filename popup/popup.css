@@ -25,7 +25,6 @@ h1 span { color: #FCA23C; }
 .head p { margin: 3px 0 0; font-size: 0.8rem; color: #9A9A9A; }
 .head > div { flex: 1; }
 
-/* on/off switch */
 .switch { position: relative; display: inline-block; cursor: pointer; }
 .switch input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
 .track {
