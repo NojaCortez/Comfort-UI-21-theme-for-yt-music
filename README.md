@@ -1,7 +1,7 @@
 # Comfort UI 21 for YouTube Music (v1.1)
 
 An extension that transforms the look of music.youtube.com into the Comfort UI 21 from Bread Player
-![description](images/preview.png)
+![description](preview.png)
 ## Installation (Chrome / Edge / Brave)
 1. Unzip the file.
 2. Go to `chrome://extensions` (or `edge://extensions` in Edge) and enable **Developer mode**.
